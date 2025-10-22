@@ -6,7 +6,7 @@ It is based on reverse-engineering work carried out using a BLE scanner and cust
 
 ---
 
-## 🧭 Overview
+## Overview
 
 The Friend pendant communicates using **Bluetooth Low Energy (BLE)**.  
 It exposes two main services:
@@ -14,7 +14,7 @@ It exposes two main services:
 1. **Custom Service** — used for audio streaming, button state, and control.
 2. **SMP Service** — standard Nordic Semiconductor (nRF) service for firmware management.
 
-## 📡 BLE Services and Characteristics
+## BLE Services and Characteristics
 
 ### **1. Custom Service**
 
@@ -56,7 +56,7 @@ A standard **Simple Management Protocol (SMP)** service used for **firmware mana
 
 ---
 
-## 🎧 Audio Streaming Details
+## Audio Streaming Details
 
 - **Characteristic:** `01000000-1111-1111-1111-111111111111`
 - **Direction:** Notify → Central
@@ -71,7 +71,7 @@ Each packet ends with a **2-byte counter** that increments with every notificati
 
 ---
 
-## 🛠 Capture & Analysis Helpers
+## Capture & Analysis Helpers
 
 The repository includes helper scripts for recording the pendant's audio stream and a companion notebook for analyzing captures.
 
